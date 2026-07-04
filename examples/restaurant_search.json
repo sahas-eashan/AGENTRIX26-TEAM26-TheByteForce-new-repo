@@ -1,0 +1,11 @@
+{
+  "request_type": "restaurant",
+  "request_id": "restaurant-demo-001",
+  "location": "Galle Fort, Sri Lanka",
+  "radius_m": 2000,
+  "cuisine": ["asian"],
+  "dietary_requirements": ["local food"],
+  "currency": "LKR",
+  "max_meal_price": "3000.00",
+  "result_limit": 5
+}

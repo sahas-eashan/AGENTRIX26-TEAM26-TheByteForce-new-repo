@@ -1,0 +1,213 @@
+{
+  "profiles": [
+    {
+      "user_id": "demo-foreign-001",
+      "nationality": "British",
+      "traveller_type": "foreign",
+      "budget": "180000.00",
+      "currency": "LKR",
+      "trip_days": 6,
+      "interests": ["wildlife", "beaches", "scenic trains", "local food"],
+      "travel_style": "comfortable",
+      "disliked_activities": ["nightlife"],
+      "food_preferences": ["local cuisine"],
+      "mobility_constraints": [],
+      "previous_feedback": ["Prefers boutique guesthouses over large hotels"]
+    },
+    {
+      "user_id": "demo-local-001",
+      "nationality": "Sri Lankan",
+      "traveller_type": "local",
+      "budget": "75000.00",
+      "currency": "LKR",
+      "trip_days": 3,
+      "interests": ["culture", "hiking", "local food"],
+      "travel_style": "budget",
+      "disliked_activities": [],
+      "food_preferences": ["vegetarian"],
+      "mobility_constraints": [],
+      "previous_feedback": ["Prefers quieter attractions", "Uses public transport when possible"]
+    }
+  ],
+  "proxy_user_contexts": [
+    {
+      "user_id": "demo-foreign-001",
+      "recent_searches": ["Sri Lanka scenic train route", "Mirissa seafood", "ethical wildlife safari"],
+      "saved_places": ["Ella", "Mirissa", "Yala National Park"],
+      "inferred_interests": ["scenic trains", "beaches", "wildlife", "local food"],
+      "travel_style_hint": "comfortable",
+      "transport_preference": "private car",
+      "avoid_expensive_hotels": false,
+      "avoid_tiring_activities": false,
+      "food_signals": ["seafood", "local cuisine"]
+    },
+    {
+      "user_id": "demo-local-001",
+      "recent_searches": ["cheap train trips from Colombo", "budget guest houses south coast"],
+      "saved_places": ["Galle", "Mirissa"],
+      "inferred_interests": ["beaches", "culture", "local food"],
+      "travel_style_hint": "budget",
+      "transport_preference": "public transport",
+      "avoid_expensive_hotels": true,
+      "avoid_tiring_activities": false,
+      "food_signals": ["rice and curry", "vegetarian"]
+    }
+  ],
+  "destinations": [
+    {
+      "name": "Colombo",
+      "region": "Western",
+      "interests": ["local food", "culture", "shopping"],
+      "recommended_nights": 1,
+      "hotel_area": "Fort or Cinnamon Gardens",
+      "meal_suggestions": ["Pettah street snacks", "Sri Lankan rice and curry"],
+      "activity_options": [
+        {"description": "Pettah market food walk", "interests": ["local food", "culture"], "duration_hours": 2.5, "cost_lkr": 2500, "intensity": "low"},
+        {"description": "Gangaramaya Temple and Independence Square", "interests": ["culture"], "duration_hours": 3, "cost_lkr": 1500, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 6000, "balanced": 11000, "comfortable": 18000}
+    },
+    {
+      "name": "Galle",
+      "region": "Southern",
+      "interests": ["culture", "beaches", "local food"],
+      "recommended_nights": 1,
+      "hotel_area": "Galle Fort edge or Unawatuna guesthouse area",
+      "meal_suggestions": ["Fort cafe lunch", "Southern rice and curry"],
+      "activity_options": [
+        {"description": "Galle Fort heritage walk", "interests": ["culture", "local food"], "duration_hours": 3, "cost_lkr": 2000, "intensity": "low"},
+        {"description": "Unawatuna beach sunset", "interests": ["beaches"], "duration_hours": 2.5, "cost_lkr": 1500, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 5500, "balanced": 10500, "comfortable": 17000}
+    },
+    {
+      "name": "Mirissa",
+      "region": "Southern",
+      "interests": ["beaches", "wildlife", "local food"],
+      "recommended_nights": 2,
+      "hotel_area": "Mirissa beach road guesthouse area",
+      "meal_suggestions": ["Seafood kotthu", "Beachside hoppers"],
+      "activity_options": [
+        {"description": "Mirissa beach and Coconut Tree Hill", "interests": ["beaches"], "duration_hours": 3, "cost_lkr": 1500, "intensity": "low"},
+        {"description": "Responsible whale-watching operator check", "interests": ["wildlife"], "duration_hours": 4, "cost_lkr": 9000, "intensity": "medium"}
+      ],
+      "accommodation_lkr": {"budget": 5500, "balanced": 10000, "comfortable": 16500}
+    },
+    {
+      "name": "Tissamaharama",
+      "region": "Southern",
+      "interests": ["wildlife", "local food"],
+      "recommended_nights": 1,
+      "hotel_area": "Tissa town guesthouse area",
+      "meal_suggestions": ["Village rice and curry", "Curd with treacle"],
+      "activity_options": [
+        {"description": "Yala National Park shared jeep safari", "interests": ["wildlife"], "duration_hours": 5, "cost_lkr": 14000, "intensity": "medium"},
+        {"description": "Tissa lake evening walk", "interests": ["wildlife", "local food"], "duration_hours": 2, "cost_lkr": 1000, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 5000, "balanced": 9000, "comfortable": 15000}
+    },
+    {
+      "name": "Kandy",
+      "region": "Central",
+      "interests": ["culture", "local food"],
+      "recommended_nights": 2,
+      "hotel_area": "Kandy lake or Peradeniya side",
+      "meal_suggestions": ["Kandyan rice and curry", "Local sweetmeats"],
+      "activity_options": [
+        {"description": "Temple of the Tooth and Kandy lake walk", "interests": ["culture"], "duration_hours": 3.5, "cost_lkr": 3500, "intensity": "low"},
+        {"description": "Peradeniya Botanical Garden", "interests": ["culture"], "duration_hours": 3, "cost_lkr": 3000, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 6000, "balanced": 11500, "comfortable": 19000}
+    },
+    {
+      "name": "Nuwara Eliya",
+      "region": "Central",
+      "interests": ["tea estates", "scenic trains", "culture"],
+      "recommended_nights": 1,
+      "hotel_area": "Nuwara Eliya town guesthouse area",
+      "meal_suggestions": ["Tea estate lunch", "Tamil vegetarian meals"],
+      "activity_options": [
+        {"description": "Tea factory and estate visit", "interests": ["tea estates", "culture"], "duration_hours": 3, "cost_lkr": 3000, "intensity": "low"},
+        {"description": "Gregory Lake easy walk", "interests": ["scenic trains", "culture"], "duration_hours": 2, "cost_lkr": 1500, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 6500, "balanced": 12000, "comfortable": 20000}
+    },
+    {
+      "name": "Ella",
+      "region": "Uva",
+      "interests": ["tea estates", "scenic trains", "hiking", "local food"],
+      "recommended_nights": 2,
+      "hotel_area": "Ella town or railway station side",
+      "meal_suggestions": ["Local rotti", "Hill-country rice and curry"],
+      "activity_options": [
+        {"description": "Nine Arches Bridge and tea viewpoint", "interests": ["scenic trains", "tea estates"], "duration_hours": 3, "cost_lkr": 2000, "intensity": "low"},
+        {"description": "Little Adam's Peak easy hike", "interests": ["hiking", "tea estates"], "duration_hours": 3.5, "cost_lkr": 1500, "intensity": "medium"}
+      ],
+      "accommodation_lkr": {"budget": 6500, "balanced": 12000, "comfortable": 20000}
+    },
+    {
+      "name": "Tangalle",
+      "region": "Southern",
+      "interests": ["beaches", "wildlife", "local food"],
+      "recommended_nights": 1,
+      "hotel_area": "Tangalle beach guesthouse strip",
+      "meal_suggestions": ["Fresh seafood curry", "Village hoppers"],
+      "activity_options": [
+        {"description": "Tangalle beach rest block", "interests": ["beaches"], "duration_hours": 3, "cost_lkr": 1200, "intensity": "low"},
+        {"description": "Rekawa turtle conservation visit", "interests": ["wildlife"], "duration_hours": 2.5, "cost_lkr": 3500, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 5500, "balanced": 10500, "comfortable": 17500}
+    },
+    {
+      "name": "Bentota",
+      "region": "Southern",
+      "interests": ["beaches", "local food"],
+      "recommended_nights": 1,
+      "hotel_area": "Aluthgama or Bentota guesthouse area",
+      "meal_suggestions": ["Seafood rice", "Local short eats"],
+      "activity_options": [
+        {"description": "Bentota beach and lagoon walk", "interests": ["beaches"], "duration_hours": 3, "cost_lkr": 1200, "intensity": "low"},
+        {"description": "Brief Garden or village food stop", "interests": ["culture", "local food"], "duration_hours": 2.5, "cost_lkr": 2500, "intensity": "low"}
+      ],
+      "accommodation_lkr": {"budget": 5000, "balanced": 9500, "comfortable": 16000}
+    },
+    {
+      "name": "Sigiriya",
+      "region": "Central",
+      "interests": ["culture", "wildlife"],
+      "recommended_nights": 1,
+      "hotel_area": "Sigiriya village guesthouse area",
+      "meal_suggestions": ["Village curry lunch", "Fresh fruit juice"],
+      "activity_options": [
+        {"description": "Sigiriya museum and village viewpoint", "interests": ["culture"], "duration_hours": 3.5, "cost_lkr": 5500, "intensity": "medium"},
+        {"description": "Minneriya elephant corridor discussion stop", "interests": ["wildlife"], "duration_hours": 3, "cost_lkr": 6000, "intensity": "medium"}
+      ],
+      "accommodation_lkr": {"budget": 6000, "balanced": 11500, "comfortable": 18500}
+    }
+  ],
+  "routes": [
+    {"origin": "Colombo", "destination": "Galle", "distance_km": 125, "road_hours": 2.5, "public_hours": 3, "train_hours": 2.75, "private_cost_lkr": 18000, "public_cost_lkr": 1200, "train_cost_lkr": 1000},
+    {"origin": "Galle", "destination": "Mirissa", "distance_km": 45, "road_hours": 1.25, "public_hours": 1.75, "train_hours": 1.5, "private_cost_lkr": 8000, "public_cost_lkr": 500, "train_cost_lkr": 500},
+    {"origin": "Mirissa", "destination": "Tissamaharama", "distance_km": 115, "road_hours": 2.5, "public_hours": 3.25, "private_cost_lkr": 16000, "public_cost_lkr": 900},
+    {"origin": "Tissamaharama", "destination": "Mirissa", "distance_km": 115, "road_hours": 2.5, "public_hours": 3.25, "private_cost_lkr": 16000, "public_cost_lkr": 900},
+    {"origin": "Mirissa", "destination": "Colombo", "distance_km": 175, "road_hours": 3.75, "public_hours": 4.5, "train_hours": 4.25, "private_cost_lkr": 24000, "public_cost_lkr": 1400, "train_cost_lkr": 1200},
+    {"origin": "Colombo", "destination": "Kandy", "distance_km": 115, "road_hours": 3.5, "public_hours": 4, "train_hours": 3, "private_cost_lkr": 16000, "public_cost_lkr": 800, "train_cost_lkr": 1200},
+    {"origin": "Kandy", "destination": "Nuwara Eliya", "distance_km": 80, "road_hours": 3, "public_hours": 4, "train_hours": 4, "private_cost_lkr": 15000, "public_cost_lkr": 700, "train_cost_lkr": 1000},
+    {"origin": "Nuwara Eliya", "destination": "Ella", "distance_km": 55, "road_hours": 2.5, "public_hours": 3.5, "train_hours": 3, "private_cost_lkr": 11000, "public_cost_lkr": 500, "train_cost_lkr": 800},
+    {"origin": "Ella", "destination": "Tangalle", "distance_km": 165, "road_hours": 4.5, "public_hours": 5.5, "private_cost_lkr": 22000, "public_cost_lkr": 1100},
+    {"origin": "Tangalle", "destination": "Galle", "distance_km": 80, "road_hours": 2, "public_hours": 2.5, "private_cost_lkr": 12000, "public_cost_lkr": 700},
+    {"origin": "Tissamaharama", "destination": "Tangalle", "distance_km": 95, "road_hours": 2, "public_hours": 2.5, "private_cost_lkr": 13000, "public_cost_lkr": 800},
+    {"origin": "Colombo", "destination": "Bentota", "distance_km": 85, "road_hours": 2, "public_hours": 2.5, "train_hours": 2, "private_cost_lkr": 13000, "public_cost_lkr": 700, "train_cost_lkr": 700},
+    {"origin": "Bentota", "destination": "Galle", "distance_km": 55, "road_hours": 1.25, "public_hours": 1.75, "train_hours": 1.5, "private_cost_lkr": 8000, "public_cost_lkr": 500, "train_cost_lkr": 500},
+    {"origin": "Galle", "destination": "Colombo", "distance_km": 125, "road_hours": 2.5, "public_hours": 3, "train_hours": 2.75, "private_cost_lkr": 18000, "public_cost_lkr": 1200, "train_cost_lkr": 1000},
+    {"origin": "Colombo", "destination": "Sigiriya", "distance_km": 175, "road_hours": 4.5, "public_hours": 5.5, "private_cost_lkr": 24000, "public_cost_lkr": 1300},
+    {"origin": "Sigiriya", "destination": "Ella", "distance_km": 190, "road_hours": 5.75, "public_hours": 7, "private_cost_lkr": 26000, "public_cost_lkr": 1500},
+    {"origin": "Ella", "destination": "Mirissa", "distance_km": 200, "road_hours": 4.75, "public_hours": 6.5, "private_cost_lkr": 26000, "public_cost_lkr": 1600}
+  ],
+  "cost_profiles": {
+    "budget": {"food_per_day_lkr": 1800, "local_transport_bias": "public transport"},
+    "low-budget": {"food_per_day_lkr": 1800, "local_transport_bias": "public transport"},
+    "balanced": {"food_per_day_lkr": 3500, "local_transport_bias": "private car"},
+    "comfortable": {"food_per_day_lkr": 5000, "local_transport_bias": "private car"}
+  }
+}

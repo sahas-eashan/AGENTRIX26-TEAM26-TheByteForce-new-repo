@@ -1,0 +1,116 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\pagestyle{plain}
+
+\definecolor{navy}{HTML}{0B1F3A}
+\definecolor{blue}{HTML}{1769E0}
+\definecolor{cyan}{HTML}{10B7C9}
+\definecolor{green}{HTML}{22A06B}
+\definecolor{softblue}{HTML}{EEF6FF}
+\definecolor{softcyan}{HTML}{EAFBFD}
+\definecolor{textgray}{HTML}{374151}
+
+\newcommand{\projecttitle}{TripLoop SL}
+\newcommand{\projectsubtitle}{Proactive Agentic Travel Companion for Sri Lanka}
+
+\newcommand{\sectiontitle}[2]{%
+    \vspace{0.35em}
+    {\Large\bfseries\textcolor{navy}{#1. #2}}\par
+    \vspace{0.1em}
+    {\color{cyan}\rule{\linewidth}{1.2pt}}
+    \vspace{0.25em}
+}
+
+\newcommand{\tag}[1]{%
+    \tikz[baseline=(txt.base)] \node[fill=softcyan, draw=cyan!55, rounded corners=7pt, inner xsep=7pt, inner ysep=3pt] (txt) {\small\textcolor{navy}{#1}};%
+}
+
+\begin{document}
+
+\begin{tikzpicture}
+    \node[
+        fill=navy,
+        rounded corners=14pt,
+        inner sep=16pt,
+        text width=0.93\linewidth
+    ] {
+        {\color{white}\LARGE\bfseries \projecttitle}\\[0.25em]
+        {\color{cyan}\large \projectsubtitle}\\[0.6em]
+        {\color{white}Interim Submission \quad | \quad Tourism and Travel Planning}
+    };
+\end{tikzpicture}
+
+\vspace{0.7em}
+\tag{Sri Lanka tourism}
+\tag{CrewAI multi-agent system}
+\tag{RAG + live context}
+\tag{Budget-aware replanning}
+
+\sectiontitle{1}{Problem Statement}
+
+Sri Lanka has beaches, wildlife, cultural heritage, hill country, and food experiences within a small travel area. The planning problem is that useful travel information is scattered across hotel sites, transport providers, weather services, travel blogs, and local recommendations.
+
+Tourists often struggle to:
+\begin{itemize}
+    \item choose destinations that match their interests, pace, group type, and budget;
+    \item estimate realistic travel time between cities, hotels, and attractions;
+    \item react to weather changes, transport delays, attraction closures, and overspending;
+    \item understand local cultural requirements and practical travel risks.
+\end{itemize}
+
+The gap is not just itinerary generation. Tourists need a proactive, context-aware, budget-aware, and adaptive travel assistant that supports the full trip.
+
+\sectiontitle{2}{Chosen Domain}
+
+\textbf{Tourism and Travel Planning}
+
+The project focuses on foreign tourists visiting Sri Lanka. This domain is suitable because it requires planning, local knowledge retrieval, booking support, cost control, cultural guidance, risk monitoring, and dynamic replanning.
+
+\sectiontitle{3}{Solution Outline}
+
+\projecttitle{} is a proactive AI travel companion that supports tourists from trip planning to trip completion.
+
+\begin{center}
+\begin{tabular}{>{\bfseries\color{navy}}p{0.24\linewidth} p{0.68\linewidth}}
+Input profile & country, age range, relationship type, group size, budget, duration, interests, pace, accommodation preferences, and transport preferences. \\
+Initial output & personalized Sri Lanka itinerary with attractions, hotels, transport options, estimated costs, and cultural guidance. \\
+Budget control & the Budget Guardian checks spending decisions and suggests trade-offs when hotels, activities, or transport exceed the plan. \\
+Live adaptation & weather, disruptions, attraction availability, and travel risks are monitored during the trip. \\
+Learning loop & daily feedback updates preference memory and improves the next recommendations. \\
+\end{tabular}
+\end{center}
+
+If a planned activity becomes unsuitable, the system recommends alternatives and updates the itinerary instead of leaving the tourist to manually search again.
+
+\sectiontitle{4}{How We Plan to Apply AI}
+
+We will implement the solution using CrewAI with specialized agents, tools, RAG, reasoning, and memory.
+
+\begin{center}
+\begin{tabular}{>{\bfseries\color{navy}}p{0.31\linewidth} p{0.60\linewidth}}
+Planning agents & Main Travel Agent, Profile Extraction Agent, Trip Planning Agent, Personalization Agent, and Itinerary Builder Agent. \\
+Knowledge tools & Web Research / Scraping Tool and Travel RAG Tool for Sri Lanka-specific travel knowledge. \\
+Booking agents & Hotel Search Agent, Hotel Booking Tool, Transport Planning Agent, Route + Cost-Time Tool, and Transport Booking Tool. \\
+Validation agents & Budget \& Time Validation Agent, Cultural Context Agent, Weather / Risk Tool, and Final Validation Agent. \\
+Feedback agents & Daily Feedback Agent, Preference Memory Agent, and Proactive Replanning Agent. \\
+\end{tabular}
+\end{center}
+
+\textbf{Core AI techniques:} advanced RAG, multi-agent coordination, personalized recommendation generation, budget and time reasoning, live risk monitoring, proactive replanning, and preference memory.
+
+\begin{center}
+    \includegraphics[width=\linewidth]{assets/mutu.png}
+\end{center}
+
+Expected outcome: \projecttitle{} acts as a digital travel companion that learns, monitors, optimizes, and adapts the trip using user feedback, budget constraints, and real-world conditions.
+
+\end{document}

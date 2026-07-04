@@ -1,0 +1,175 @@
+{
+  "weather_forecasts": [
+    {
+      "location": "Ella",
+      "date": "2026-06-21",
+      "condition": "heavy rain",
+      "rain_mm": 48,
+      "wind_kmph": 28,
+      "risk_level": "high",
+      "notes": ["Landslide-prone hill-country roads possible.", "Outdoor hikes should be avoided."]
+    },
+    {
+      "location": "Kandy",
+      "date": "2026-06-20",
+      "condition": "partly cloudy",
+      "rain_mm": 4,
+      "wind_kmph": 10,
+      "risk_level": "low",
+      "notes": ["Suitable for temple visits and city walking."]
+    },
+    {
+      "location": "Mirissa",
+      "date": "2026-06-21",
+      "condition": "rough sea and scattered rain",
+      "rain_mm": 18,
+      "wind_kmph": 34,
+      "risk_level": "high",
+      "notes": ["Sea conditions may affect whale-watching boats.", "Check operator cancellation before leaving."]
+    },
+    {
+      "location": "Galle Fort",
+      "date": "2026-06-21",
+      "condition": "partly cloudy",
+      "rain_mm": 6,
+      "wind_kmph": 14,
+      "risk_level": "low",
+      "notes": ["Outdoor heritage walks remain reasonable with sun protection."]
+    }
+  ],
+  "safety_advisories": [
+    {
+      "location": "Ella",
+      "activity": "hike",
+      "status": "unsafe in heavy rain",
+      "risk_level": "high",
+      "notes": ["Trails can become slippery.", "Avoid Little Adam's Peak and Ella Rock during heavy rain."]
+    },
+    {
+      "location": "Mirissa",
+      "activity": "whale watching",
+      "status": "weather dependent",
+      "risk_level": "high",
+      "notes": ["Rough sea risk is significant.", "Use only licensed operators and confirm morning sea conditions."]
+    },
+    {
+      "location": "Kandy",
+      "activity": "temple visit",
+      "status": "safe with etiquette requirements",
+      "risk_level": "low",
+      "notes": ["Keep shoulders and knees covered.", "Remove shoes and hats before entering shrine areas."]
+    },
+    {
+      "location": "Galle Fort",
+      "activity": "walking tour",
+      "status": "safe",
+      "risk_level": "low",
+      "notes": ["Watch traffic on narrow lanes.", "Carry water for midday heat."]
+    }
+  ],
+  "attraction_statuses": [
+    {
+      "name": "Little Adam's Peak",
+      "location": "Ella",
+      "date": "2026-06-21",
+      "status": "open but not recommended",
+      "opening_hours": "06:00-18:00",
+      "risk_level": "high",
+      "notes": ["Trail remains physically open but should be avoided in heavy rain."]
+    },
+    {
+      "name": "Temple of the Tooth",
+      "location": "Kandy",
+      "date": "2026-06-20",
+      "status": "open",
+      "opening_hours": "05:30-20:00",
+      "risk_level": "low",
+      "notes": ["Busy around puja times.", "Dress modestly and keep voices low."]
+    },
+    {
+      "name": "Mirissa Whale Watching",
+      "location": "Mirissa",
+      "date": "2026-06-21",
+      "status": "operator confirmation required",
+      "opening_hours": "06:00 departure if sea conditions permit",
+      "risk_level": "high",
+      "notes": ["Trips may be cancelled due to rough sea.", "Avoid prepaying non-refundable tickets."]
+    }
+  ],
+  "transport_disruptions": [
+    {
+      "route": "Ella-Badulla",
+      "location": "Ella",
+      "date": "2026-06-21",
+      "status": "possible delays",
+      "risk_level": "medium",
+      "notes": ["Hill-country roads and rail may slow during heavy rain."]
+    },
+    {
+      "route": "Colombo-Kandy",
+      "location": "Kandy",
+      "date": "2026-06-20",
+      "status": "normal",
+      "risk_level": "low",
+      "notes": ["No mock disruption reported."]
+    },
+    {
+      "route": "Mirissa-Galle",
+      "location": "Mirissa",
+      "date": "2026-06-21",
+      "status": "normal road transport",
+      "risk_level": "low",
+      "notes": ["Road transport remains available even if boats are cancelled."]
+    }
+  ],
+  "events_festivals": [
+    {
+      "location": "Kandy",
+      "date": "2026-06-20",
+      "name": "Temple puja times",
+      "impact": "crowding near shrine rooms",
+      "risk_level": "medium",
+      "notes": ["Expect queues around morning and evening worship periods."]
+    },
+    {
+      "location": "Galle Fort",
+      "date": "2026-06-21",
+      "name": "Weekend heritage walk crowding",
+      "impact": "moderate crowding",
+      "risk_level": "low",
+      "notes": ["Start early morning for quieter streets."]
+    }
+  ],
+  "culture_etiquette": [
+    {
+      "context": "temple",
+      "location": "Sri Lanka",
+      "risk_level": "medium",
+      "rules": [
+        "Cover shoulders and knees.",
+        "Remove shoes and hats before entering shrine areas.",
+        "Do not turn your back to Buddha statues for selfies.",
+        "Keep voices low and avoid public displays of affection."
+      ]
+    },
+    {
+      "context": "wildlife",
+      "location": "Sri Lanka",
+      "risk_level": "medium",
+      "rules": [
+        "Use licensed operators.",
+        "Do not feed or approach animals.",
+        "Keep distance from elephants and marine wildlife."
+      ]
+    },
+    {
+      "context": "beach",
+      "location": "Sri Lanka",
+      "risk_level": "low",
+      "rules": [
+        "Follow lifeguard and red-flag warnings.",
+        "Dress modestly when leaving the beach area."
+      ]
+    }
+  ]
+}

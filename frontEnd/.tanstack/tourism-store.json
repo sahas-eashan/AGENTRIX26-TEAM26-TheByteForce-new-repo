@@ -1,0 +1,1119 @@
+{
+  "savedItems": [],
+  "trips": [
+    {
+      "id": "trip-1781996197765",
+      "userId": "demo-traveller-ruwan",
+      "name": "7-day draft from Colombo for foreign traveller, budget LKR 600819.95.",
+      "status": "upcoming",
+      "startsAt": "2026-07-15",
+      "endsAt": "2026-07-22",
+      "travellerCount": 2,
+      "destinationIds": [
+        "ella",
+        "galle",
+        "kandy"
+      ],
+      "budget": {
+        "planned": {
+          "amount": 138000,
+          "currency": "LKR"
+        },
+        "spent": {
+          "amount": 0,
+          "currency": "LKR"
+        }
+      },
+      "riskState": "low",
+      "transportSummary": "Colombo to Ella by route research required (8.00h), Ella to Galle by route research required (8.00h), Galle to Kandy by route research required (8.00h), Kandy to Kandy by local transfer (0.00h)",
+      "hotelSummary": "Ella town or railway station side, Galle Fort edge or Unawatuna guesthouse area, Kandy lake or Peradeniya side",
+      "notes": [
+        "Created from a validated multi-agent planning result.",
+        "Activity-level costs are unavailable; day and trip estimates remain authoritative."
+      ],
+      "itinerary": [
+        {
+          "id": "trip-1781996197765-day-1",
+          "dayNumber": 1,
+          "date": "2026-07-15",
+          "title": "Ella",
+          "destinationIds": [
+            "ella"
+          ],
+          "riskNotes": [
+            "No reference route entry exists; map API lookup is required later.",
+            "Keep the activity block light after the transfer.",
+            "Modify timing or transport and keep a backup activity ready.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 17500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Ella town or railway station side",
+          "mealSuggestions": [
+            "Local rotti",
+            "Hill-country rice and curry",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-1-activity-1",
+              "title": "Nine Arches Bridge and tea viewpoint",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Ella",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Colombo to Ella by route research required (8.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781996197765-day-2",
+          "dayNumber": 2,
+          "date": "2026-07-16",
+          "title": "Galle",
+          "destinationIds": [
+            "galle"
+          ],
+          "riskNotes": [
+            "No reference route entry exists; map API lookup is required later.",
+            "Keep the activity block light after the transfer.",
+            "Modify timing or transport and keep a backup activity ready.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 16000,
+            "currency": "LKR"
+          },
+          "hotelArea": "Galle Fort edge or Unawatuna guesthouse area",
+          "mealSuggestions": [
+            "Fort cafe lunch",
+            "Southern rice and curry",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-2-activity-1",
+              "title": "Galle Fort heritage walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Galle",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Ella to Galle by route research required (8.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781996197765-day-3",
+          "dayNumber": 3,
+          "date": "2026-07-17",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No reference route entry exists; map API lookup is required later.",
+            "Keep the activity block light after the transfer.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 18500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-3-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Galle to Kandy by route research required (8.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781996197765-day-4",
+          "dayNumber": 4,
+          "date": "2026-07-18",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-4-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781996197765-day-4-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781996197765-day-5",
+          "dayNumber": 5,
+          "date": "2026-07-19",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-5-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781996197765-day-5-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781996197765-day-6",
+          "dayNumber": 6,
+          "date": "2026-07-20",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-6-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781996197765-day-6-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781996197765-day-7",
+          "dayNumber": 7,
+          "date": "2026-07-21",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781996197765-day-7-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781996197765-day-7-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        }
+      ],
+      "savedItemIds": []
+    },
+    {
+      "id": "trip-1781995897713",
+      "userId": "demo-traveller-ruwan",
+      "name": "7-day draft from Colombo for foreign traveller, budget LKR 600819.95.",
+      "status": "upcoming",
+      "startsAt": "2026-07-15",
+      "endsAt": "2026-07-22",
+      "travellerCount": 2,
+      "destinationIds": [
+        "ella",
+        "galle",
+        "kandy"
+      ],
+      "budget": {
+        "planned": {
+          "amount": 138000,
+          "currency": "LKR"
+        },
+        "spent": {
+          "amount": 0,
+          "currency": "LKR"
+        }
+      },
+      "riskState": "low",
+      "transportSummary": "Colombo to Ella by route research required (8.00h), Ella to Galle by route research required (8.00h), Galle to Kandy by route research required (8.00h), Kandy to Kandy by local transfer (0.00h)",
+      "hotelSummary": "Ella town or railway station side, Galle Fort edge or Unawatuna guesthouse area, Kandy lake or Peradeniya side",
+      "notes": [
+        "Created from a validated multi-agent planning result.",
+        "Activity-level costs are unavailable; day and trip estimates remain authoritative."
+      ],
+      "itinerary": [
+        {
+          "id": "trip-1781995897713-day-1",
+          "dayNumber": 1,
+          "date": "2026-07-15",
+          "title": "Ella",
+          "destinationIds": [
+            "ella"
+          ],
+          "riskNotes": [
+            "No reference route entry exists; map API lookup is required later.",
+            "Keep the activity block light after the transfer.",
+            "Modify timing or transport and keep a backup activity ready.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 17500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Ella town or railway station side",
+          "mealSuggestions": [
+            "Local rotti",
+            "Hill-country rice and curry",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-1-activity-1",
+              "title": "Nine Arches Bridge and tea viewpoint",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Ella",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Colombo to Ella by route research required (8.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781995897713-day-2",
+          "dayNumber": 2,
+          "date": "2026-07-16",
+          "title": "Galle",
+          "destinationIds": [
+            "galle"
+          ],
+          "riskNotes": [
+            "No reference route entry exists; map API lookup is required later.",
+            "Keep the activity block light after the transfer.",
+            "Modify timing or transport and keep a backup activity ready.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 16000,
+            "currency": "LKR"
+          },
+          "hotelArea": "Galle Fort edge or Unawatuna guesthouse area",
+          "mealSuggestions": [
+            "Fort cafe lunch",
+            "Southern rice and curry",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-2-activity-1",
+              "title": "Galle Fort heritage walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Galle",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Ella to Galle by route research required (8.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781995897713-day-3",
+          "dayNumber": 3,
+          "date": "2026-07-17",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No reference route entry exists; map API lookup is required later.",
+            "Keep the activity block light after the transfer.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 18500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-3-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Galle to Kandy by route research required (8.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781995897713-day-4",
+          "dayNumber": 4,
+          "date": "2026-07-18",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-4-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781995897713-day-4-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781995897713-day-5",
+          "dayNumber": 5,
+          "date": "2026-07-19",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-5-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781995897713-day-5-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781995897713-day-6",
+          "dayNumber": 6,
+          "date": "2026-07-20",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-6-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781995897713-day-6-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "trip-1781995897713-day-7",
+          "dayNumber": 7,
+          "date": "2026-07-21",
+          "title": "Kandy",
+          "destinationIds": [
+            "kandy"
+          ],
+          "riskNotes": [
+            "No inter-city transfer planned.",
+            "Continue as planned while following the listed precautions.",
+            "Check live provider status before departure."
+          ],
+          "estimatedCost": {
+            "amount": 21500,
+            "currency": "LKR"
+          },
+          "hotelArea": "Kandy lake or Peradeniya side",
+          "mealSuggestions": [
+            "Kandyan rice and curry",
+            "Local sweetmeats",
+            "Seafood"
+          ],
+          "activities": [
+            {
+              "id": "trip-1781995897713-day-7-activity-1",
+              "title": "Temple of the Tooth and Kandy lake walk",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "trip-1781995897713-day-7-activity-2",
+              "title": "Peradeniya Botanical Garden",
+              "type": "experience",
+              "startsAt": "Flexible",
+              "endsAt": "Flexible",
+              "location": "Kandy",
+              "cost": {
+                "amount": 0,
+                "currency": "LKR"
+              },
+              "transport": "Kandy to Kandy by local transfer (0.00h)",
+              "notes": "Included in the authoritative day-level estimate.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        }
+      ],
+      "savedItemIds": []
+    },
+    {
+      "id": "trip-current-culture-coast",
+      "userId": "demo-traveller-ruwan",
+      "name": "Culture to Coast Live Trip",
+      "status": "current",
+      "startsAt": "2026-06-19",
+      "endsAt": "2026-06-25",
+      "travellerCount": 2,
+      "destinationIds": [
+        "dest-kandy",
+        "dest-ella",
+        "dest-galle"
+      ],
+      "budget": {
+        "planned": {
+          "amount": 1450,
+          "currency": "USD"
+        },
+        "spent": {
+          "amount": 820,
+          "currency": "USD"
+        }
+      },
+      "riskState": "watch",
+      "transportSummary": "Driver from Kandy to Nanu Oya, reserved rail to Ella, coastal transfer to Galle.",
+      "hotelSummary": "Boutique stays in Kandy, Ella and Galle.",
+      "notes": [
+        "Keep rain gear accessible.",
+        "Confirm Kandy-Ella rail by 19:00 the night before."
+      ],
+      "savedItemIds": [
+        "dest-ella",
+        "rest-pedlars",
+        "exp-ella-rail"
+      ],
+      "itinerary": [
+        {
+          "id": "day-current-1",
+          "dayNumber": 1,
+          "date": "2026-06-21",
+          "title": "Kandy to Ella",
+          "destinationIds": [
+            "dest-kandy",
+            "dest-ella"
+          ],
+          "riskNotes": [
+            "Afternoon rain possible near Nine Arches."
+          ],
+          "activities": [
+            {
+              "id": "act-current-rail",
+              "title": "Kandy-Ella rail segment",
+              "type": "experience",
+              "startsAt": "08:30",
+              "endsAt": "14:00",
+              "location": "Kandy Railway Station",
+              "cost": {
+                "amount": 18,
+                "currency": "USD"
+              },
+              "transport": "Private car with rail segments",
+              "notes": "AI planner can re-sequence this if weather or transport changes.",
+              "riskLevel": "medium",
+              "status": "planned"
+            },
+            {
+              "id": "act-current-nine",
+              "title": "Nine Arches viewpoint",
+              "type": "experience",
+              "startsAt": "15:30",
+              "endsAt": "17:00",
+              "location": "Ella",
+              "cost": {
+                "amount": 0,
+                "currency": "USD"
+              },
+              "transport": "Private car with rail segments",
+              "notes": "AI planner can re-sequence this if weather or transport changes.",
+              "riskLevel": "medium",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "day-current-2",
+          "dayNumber": 2,
+          "date": "2026-06-22",
+          "title": "Ella ridge walks",
+          "destinationIds": [
+            "dest-ella"
+          ],
+          "riskNotes": [
+            "Start early before cloud builds."
+          ],
+          "activities": [
+            {
+              "id": "act-current-little-adams",
+              "title": "Little Adam's Peak",
+              "type": "experience",
+              "startsAt": "06:30",
+              "endsAt": "09:00",
+              "location": "Ella",
+              "cost": {
+                "amount": 8,
+                "currency": "USD"
+              },
+              "transport": "Private car with rail segments",
+              "notes": "AI planner can re-sequence this if weather or transport changes.",
+              "riskLevel": "low",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trip-upcoming-family-east",
+      "userId": "demo-traveller-ruwan",
+      "name": "Family East Coast School Break",
+      "status": "upcoming",
+      "startsAt": "2026-07-15",
+      "endsAt": "2026-07-24",
+      "travellerCount": 4,
+      "destinationIds": [
+        "dest-sigiriya",
+        "dest-polonnaruwa",
+        "dest-mirissa"
+      ],
+      "budget": {
+        "planned": {
+          "amount": 2800,
+          "currency": "USD"
+        },
+        "spent": {
+          "amount": 350,
+          "currency": "USD"
+        }
+      },
+      "riskState": "low",
+      "transportSummary": "Van with child seats; short transfer days.",
+      "hotelSummary": "Family rooms and pools prioritised.",
+      "notes": [
+        "Avoid long midday climbs with kids."
+      ],
+      "savedItemIds": [
+        "dest-sigiriya",
+        "hotel-cinnamon-habarana"
+      ],
+      "itinerary": [
+        {
+          "id": "day-upcoming-1",
+          "dayNumber": 1,
+          "date": "2026-07-15",
+          "title": "Arrival and Sigiriya base",
+          "destinationIds": [
+            "dest-sigiriya"
+          ],
+          "riskNotes": [
+            "Heat break 12:00-15:30."
+          ],
+          "activities": [
+            {
+              "id": "act-upcoming-pidurangala",
+              "title": "Pidurangala sunset option",
+              "type": "experience",
+              "startsAt": "16:00",
+              "endsAt": "18:30",
+              "location": "Sigiriya",
+              "cost": {
+                "amount": 20,
+                "currency": "USD"
+              },
+              "transport": "Private car with rail segments",
+              "notes": "AI planner can re-sequence this if weather or transport changes.",
+              "riskLevel": "low",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trip-previous-wildlife",
+      "userId": "demo-traveller-ruwan",
+      "name": "Wildlife and Fort Weekend",
+      "status": "previous",
+      "startsAt": "2026-03-08",
+      "endsAt": "2026-03-12",
+      "travellerCount": 2,
+      "destinationIds": [
+        "dest-yala",
+        "dest-galle"
+      ],
+      "budget": {
+        "planned": {
+          "amount": 1050,
+          "currency": "USD"
+        },
+        "spent": {
+          "amount": 990,
+          "currency": "USD"
+        }
+      },
+      "riskState": "low",
+      "transportSummary": "Driver with Yala safari jeep.",
+      "hotelSummary": "Eco lodge and Galle boutique hotel.",
+      "notes": [
+        "Completed trip; live actions disabled."
+      ],
+      "savedItemIds": [],
+      "itinerary": [
+        {
+          "id": "day-previous-1",
+          "dayNumber": 1,
+          "date": "2026-03-09",
+          "title": "Yala safari",
+          "destinationIds": [
+            "dest-yala"
+          ],
+          "riskNotes": [],
+          "activities": [
+            {
+              "id": "act-previous-yala",
+              "title": "Dawn safari",
+              "type": "experience",
+              "startsAt": "05:30",
+              "endsAt": "10:30",
+              "location": "Yala",
+              "cost": {
+                "amount": 95,
+                "currency": "USD"
+              },
+              "transport": "Private car with rail segments",
+              "notes": "AI planner can re-sequence this if weather or transport changes.",
+              "riskLevel": "low",
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trip-draft-honeymoon",
+      "userId": "demo-traveller-ruwan",
+      "name": "Draft Honeymoon: Tea and Coast",
+      "status": "draft",
+      "travellerCount": 2,
+      "destinationIds": [
+        "dest-nuwara-eliya",
+        "dest-ella",
+        "dest-mirissa"
+      ],
+      "budget": {
+        "planned": {
+          "amount": 2200,
+          "currency": "USD"
+        },
+        "spent": {
+          "amount": 0,
+          "currency": "USD"
+        }
+      },
+      "riskState": "low",
+      "transportSummary": "Draft: rail plus private coastal transfer.",
+      "hotelSummary": "Boutique and beach stays under review.",
+      "notes": [
+        "Generated by planner; dates not locked."
+      ],
+      "savedItemIds": [
+        "hotel-98-acres",
+        "hotel-triple-o-six"
+      ],
+      "itinerary": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-sigiriya-1",
+      "userId": "demo-traveller-ruwan",
+      "authorName": "Ruwan P.",
+      "targetType": "destination",
+      "targetId": "dest-sigiriya",
+      "rating": 5,
+      "title": "Worth the early start",
+      "body": "The climb was manageable before the heat, and the water gardens were better with a guide.",
+      "photos": [
+        "/src/assets/sigiriya.jpg"
+      ],
+      "createdAt": "2026-06-10T08:00:00+05:30",
+      "helpfulCount": 12,
+      "reported": false
+    },
+    {
+      "id": "rev-ella-1",
+      "userId": "demo-maya",
+      "authorName": "Maya S.",
+      "targetType": "experience",
+      "targetId": "exp-ella-rail",
+      "rating": 4,
+      "title": "Views are real, delays are too",
+      "body": "Reserve seats and keep the afternoon flexible. The app's buffer made the day less stressful.",
+      "photos": [
+        "/src/assets/ella-train.jpg"
+      ],
+      "createdAt": "2026-05-18T12:20:00+05:30",
+      "helpfulCount": 9,
+      "reported": false
+    },
+    {
+      "id": "rev-galle-1",
+      "userId": "demo-james",
+      "authorName": "James W.",
+      "targetType": "restaurant",
+      "targetId": "rest-pedlars",
+      "rating": 4,
+      "title": "Easy fort lunch",
+      "body": "Good stop between the maritime museum and ramparts. Book ahead during weekends.",
+      "photos": [
+        "/src/assets/galle.jpg"
+      ],
+      "createdAt": "2026-04-02T19:30:00+05:30",
+      "helpfulCount": 5,
+      "reported": false
+    }
+  ]
+}

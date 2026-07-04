@@ -1,0 +1,903 @@
+﻿{
+    "locations":  [
+                      {
+                          "name":  "Colombo",
+                          "category":  "city",
+                          "interests":  [
+                                            "culture",
+                                            "local food",
+                                            "shopping"
+                                        ]
+                      },
+                      {
+                          "name":  "Negombo",
+                          "category":  "beach",
+                          "interests":  [
+                                            "beaches",
+                                            "local food"
+                                        ]
+                      },
+                      {
+                          "name":  "Bentota",
+                          "category":  "beach",
+                          "interests":  [
+                                            "beaches",
+                                            "water sports"
+                                        ]
+                      },
+                      {
+                          "name":  "Galle Fort",
+                          "category":  "heritage",
+                          "interests":  [
+                                            "culture",
+                                            "local food",
+                                            "beaches"
+                                        ]
+                      },
+                      {
+                          "name":  "Unawatuna",
+                          "category":  "beach",
+                          "interests":  [
+                                            "beaches",
+                                            "local food"
+                                        ]
+                      },
+                      {
+                          "name":  "Mirissa",
+                          "category":  "beach",
+                          "interests":  [
+                                            "beaches",
+                                            "wildlife",
+                                            "local food"
+                                        ]
+                      },
+                      {
+                          "name":  "Matara",
+                          "category":  "city",
+                          "interests":  [
+                                            "local food",
+                                            "beaches"
+                                        ]
+                      },
+                      {
+                          "name":  "Tissamaharama",
+                          "category":  "wildlife_base",
+                          "interests":  [
+                                            "wildlife",
+                                            "local food"
+                                        ]
+                      },
+                      {
+                          "name":  "Yala National Park",
+                          "category":  "wildlife",
+                          "interests":  [
+                                            "wildlife"
+                                        ]
+                      },
+                      {
+                          "name":  "Kandy",
+                          "category":  "city",
+                          "interests":  [
+                                            "culture",
+                                            "local food"
+                                        ]
+                      },
+                      {
+                          "name":  "Dambulla",
+                          "category":  "heritage",
+                          "interests":  [
+                                            "culture"
+                                        ]
+                      },
+                      {
+                          "name":  "Sigiriya",
+                          "category":  "heritage",
+                          "interests":  [
+                                            "culture",
+                                            "wildlife"
+                                        ]
+                      },
+                      {
+                          "name":  "Nuwara Eliya",
+                          "category":  "hill_country",
+                          "interests":  [
+                                            "tea estates",
+                                            "scenic trains"
+                                        ]
+                      },
+                      {
+                          "name":  "Ella",
+                          "category":  "hill_country",
+                          "interests":  [
+                                            "tea estates",
+                                            "scenic trains",
+                                            "hiking",
+                                            "local food"
+                                        ]
+                      },
+                      {
+                          "name":  "Badulla",
+                          "category":  "city",
+                          "interests":  [
+                                            "scenic trains",
+                                            "local food"
+                                        ]
+                      }
+                  ],
+    "edges":  [
+                  {
+                      "origin":  "Colombo",
+                      "destination":  "Negombo",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  38,
+                                          "travel_hours":  1.4,
+                                          "cost_lkr":  350,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Frequent buses; can be crowded at peak times."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  38,
+                                          "travel_hours":  0.9,
+                                          "cost_lkr":  6500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Good for luggage or late arrivals."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Colombo",
+                      "destination":  "Bentota",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  85,
+                                          "travel_hours":  2.0,
+                                          "cost_lkr":  700,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Coastal train; reserve seats if possible."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  85,
+                                          "travel_hours":  2.5,
+                                          "cost_lkr":  700,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Budget option with more roadside stops."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  85,
+                                          "travel_hours":  1.9,
+                                          "cost_lkr":  13000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Fastest door-to-door option."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Bentota",
+                      "destination":  "Galle Fort",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  55,
+                                          "travel_hours":  1.5,
+                                          "cost_lkr":  500,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Coastal train segment."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  55,
+                                          "travel_hours":  1.75,
+                                          "cost_lkr":  500,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Cheapest frequent option."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  55,
+                                          "travel_hours":  1.25,
+                                          "cost_lkr":  8000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Useful if carrying luggage."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Colombo",
+                      "destination":  "Galle Fort",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  125,
+                                          "travel_hours":  2.75,
+                                          "cost_lkr":  1000,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Direct coastal train."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  125,
+                                          "travel_hours":  3.25,
+                                          "cost_lkr":  900,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Frequent highway and normal bus options."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  125,
+                                          "travel_hours":  2.4,
+                                          "cost_lkr":  18000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Fastest and easiest with luggage."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Galle Fort",
+                      "destination":  "Unawatuna",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  6,
+                                          "travel_hours":  0.35,
+                                          "cost_lkr":  150,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Very cheap local bus."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "tuk_tuk",
+                                          "distance_km":  6,
+                                          "travel_hours":  0.25,
+                                          "cost_lkr":  900,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Best short-hop option from the fort."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  6,
+                                          "travel_hours":  0.2,
+                                          "cost_lkr":  1500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Convenient but expensive for the distance."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Galle Fort",
+                      "destination":  "Mirissa",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  45,
+                                          "travel_hours":  1.5,
+                                          "cost_lkr":  500,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Check train time before relying on this leg."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  45,
+                                          "travel_hours":  1.75,
+                                          "cost_lkr":  500,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Frequent budget option."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  45,
+                                          "travel_hours":  1.15,
+                                          "cost_lkr":  8000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Good for family or luggage."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Unawatuna",
+                      "destination":  "Mirissa",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  39,
+                                          "travel_hours":  1.45,
+                                          "cost_lkr":  450,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Budget coastal bus."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  39,
+                                          "travel_hours":  1.0,
+                                          "cost_lkr":  6500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Direct beach-to-beach transfer."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Mirissa",
+                      "destination":  "Matara",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  12,
+                                          "travel_hours":  0.35,
+                                          "cost_lkr":  150,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Frequent local bus."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "tuk_tuk",
+                                          "distance_km":  12,
+                                          "travel_hours":  0.3,
+                                          "cost_lkr":  1500,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Useful for short transfer with bags."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  12,
+                                          "travel_hours":  0.25,
+                                          "cost_lkr":  2500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Convenient but not necessary for most budget travellers."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Matara",
+                      "destination":  "Tissamaharama",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  130,
+                                          "travel_hours":  3.25,
+                                          "cost_lkr":  900,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Budget route toward Yala base."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  130,
+                                          "travel_hours":  2.6,
+                                          "cost_lkr":  17000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Good if arriving late for safari timing."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Tissamaharama",
+                      "destination":  "Yala National Park",
+                      "options":  [
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  22,
+                                          "travel_hours":  0.6,
+                                          "cost_lkr":  4500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Taxi or safari jeep transfer needed."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "private_car",
+                                          "distance_km":  22,
+                                          "travel_hours":  0.6,
+                                          "cost_lkr":  6500,
+                                          "comfort":  5,
+                                          "notes":  [
+                                                        "Best when bundled with safari jeep pickup."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Colombo",
+                      "destination":  "Kandy",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  115,
+                                          "travel_hours":  3.0,
+                                          "cost_lkr":  1200,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Scenic and usually better than road traffic."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  115,
+                                          "travel_hours":  4.0,
+                                          "cost_lkr":  800,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Cheapest direct option."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  115,
+                                          "travel_hours":  3.4,
+                                          "cost_lkr":  16000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Door-to-door but traffic-sensitive."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Colombo",
+                      "destination":  "Dambulla",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  160,
+                                          "travel_hours":  4.5,
+                                          "cost_lkr":  1100,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Budget route to the cultural triangle."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  160,
+                                          "travel_hours":  4.0,
+                                          "cost_lkr":  22000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Faster with stops possible."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Dambulla",
+                      "destination":  "Sigiriya",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  18,
+                                          "travel_hours":  0.7,
+                                          "cost_lkr":  200,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Local connection; may need waiting time."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "tuk_tuk",
+                                          "distance_km":  18,
+                                          "travel_hours":  0.45,
+                                          "cost_lkr":  2200,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Practical short connection."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  18,
+                                          "travel_hours":  0.4,
+                                          "cost_lkr":  3500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Best with luggage or heat."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Sigiriya",
+                      "destination":  "Kandy",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  95,
+                                          "travel_hours":  3.2,
+                                          "cost_lkr":  700,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "May require transfer via Dambulla/Matale."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  95,
+                                          "travel_hours":  2.6,
+                                          "cost_lkr":  14500,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Best direct option."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Kandy",
+                      "destination":  "Nuwara Eliya",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  80,
+                                          "travel_hours":  4.0,
+                                          "cost_lkr":  1000,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Scenic but slower; check seat availability."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  80,
+                                          "travel_hours":  4.0,
+                                          "cost_lkr":  700,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Cheap but winding road."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  80,
+                                          "travel_hours":  3.0,
+                                          "cost_lkr":  15000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Better for families or motion-sensitive travellers."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Nuwara Eliya",
+                      "destination":  "Ella",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  55,
+                                          "travel_hours":  3.0,
+                                          "cost_lkr":  800,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Classic hill-country scenic train."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  55,
+                                          "travel_hours":  3.5,
+                                          "cost_lkr":  500,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Cheapest but less comfortable."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  55,
+                                          "travel_hours":  2.5,
+                                          "cost_lkr":  11000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Faster but misses train experience."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Ella",
+                      "destination":  "Badulla",
+                      "options":  [
+                                      {
+                                          "mode":  "train",
+                                          "distance_km":  22,
+                                          "travel_hours":  1.0,
+                                          "cost_lkr":  300,
+                                          "comfort":  3,
+                                          "notes":  [
+                                                        "Short scenic train continuation."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  22,
+                                          "travel_hours":  0.8,
+                                          "cost_lkr":  250,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Frequent road option."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  22,
+                                          "travel_hours":  0.6,
+                                          "cost_lkr":  4000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Easy short private transfer."
+                                                    ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "origin":  "Ella",
+                      "destination":  "Mirissa",
+                      "options":  [
+                                      {
+                                          "mode":  "bus",
+                                          "distance_km":  200,
+                                          "travel_hours":  6.5,
+                                          "cost_lkr":  1600,
+                                          "comfort":  2,
+                                          "notes":  [
+                                                        "Long public route; tiring for one day."
+                                                    ]
+                                      },
+                                      {
+                                          "mode":  "taxi",
+                                          "distance_km":  200,
+                                          "travel_hours":  4.75,
+                                          "cost_lkr":  26000,
+                                          "comfort":  4,
+                                          "notes":  [
+                                                        "Long but feasible private transfer."
+                                                    ]
+                                      }
+                                  ]
+                  }
+              ],
+    "vehicle_pricing_profiles":  {
+                                     "tuk_tuk":  {
+                                                     "base_fare_lkr":  150,
+                                                     "per_km_lkr":  70,
+                                                     "per_minute_lkr":  8,
+                                                     "class_multiplier":  1
+                                                 },
+                                     "economy":  {
+                                                     "base_fare_lkr":  250,
+                                                     "per_km_lkr":  80,
+                                                     "per_minute_lkr":  15,
+                                                     "class_multiplier":  1
+                                                 },
+                                     "standard":  {
+                                                      "base_fare_lkr":  250,
+                                                      "per_km_lkr":  100,
+                                                      "per_minute_lkr":  20,
+                                                      "class_multiplier":  1
+                                                  },
+                                     "sedan":  {
+                                                   "base_fare_lkr":  250,
+                                                   "per_km_lkr":  90,
+                                                   "per_minute_lkr":  18,
+                                                   "class_multiplier":  1
+                                               },
+                                     "luxury":  {
+                                                    "base_fare_lkr":  250,
+                                                    "per_km_lkr":  150,
+                                                    "per_minute_lkr":  30,
+                                                    "class_multiplier":  1.5
+                                                },
+                                     "suv":  {
+                                                 "base_fare_lkr":  250,
+                                                 "per_km_lkr":  120,
+                                                 "per_minute_lkr":  25,
+                                                 "class_multiplier":  1.2
+                                             },
+                                     "van":  {
+                                                 "base_fare_lkr":  250,
+                                                 "per_km_lkr":  130,
+                                                 "per_minute_lkr":  26,
+                                                 "class_multiplier":  1.3
+                                             },
+                                     "minivan":  {
+                                                     "base_fare_lkr":  250,
+                                                     "per_km_lkr":  125,
+                                                     "per_minute_lkr":  24,
+                                                     "class_multiplier":  1.25
+                                                 },
+                                     "accessible":  {
+                                                        "base_fare_lkr":  250,
+                                                        "per_km_lkr":  125,
+                                                        "per_minute_lkr":  25,
+                                                        "class_multiplier":  1.25
+                                                    }
+                                 },
+    "vehicle_fleet":  [
+                          {
+                              "id":  "SLV001",
+                              "type":  "sedan",
+                              "location":  "Colombo",
+                              "capacity":  4,
+                              "features":  [
+                                               "air_conditioning",
+                                               "luggage_space"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV002",
+                              "type":  "van",
+                              "location":  "Colombo",
+                              "capacity":  8,
+                              "features":  [
+                                               "air_conditioning",
+                                               "large_luggage_space"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV003",
+                              "type":  "luxury",
+                              "location":  "Colombo",
+                              "capacity":  4,
+                              "features":  [
+                                               "air_conditioning",
+                                               "premium_interior",
+                                               "luggage_space"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV004",
+                              "type":  "accessible",
+                              "location":  "Colombo",
+                              "capacity":  4,
+                              "features":  [
+                                               "air_conditioning",
+                                               "wheelchair_accessible",
+                                               "luggage_space"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV005",
+                              "type":  "tuk_tuk",
+                              "location":  "Galle Fort",
+                              "capacity":  3,
+                              "features":  [
+                                               "short_transfer"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV006",
+                              "type":  "sedan",
+                              "location":  "Galle Fort",
+                              "capacity":  4,
+                              "features":  [
+                                               "air_conditioning",
+                                               "luggage_space"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV007",
+                              "type":  "suv",
+                              "location":  "Kandy",
+                              "capacity":  6,
+                              "features":  [
+                                               "air_conditioning",
+                                               "luggage_space",
+                                               "hill_country"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV008",
+                              "type":  "van",
+                              "location":  "Kandy",
+                              "capacity":  8,
+                              "features":  [
+                                               "air_conditioning",
+                                               "large_luggage_space"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV009",
+                              "type":  "sedan",
+                              "location":  "Nuwara Eliya",
+                              "capacity":  4,
+                              "features":  [
+                                               "air_conditioning",
+                                               "luggage_space",
+                                               "hill_country"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV010",
+                              "type":  "suv",
+                              "location":  "Sigiriya",
+                              "capacity":  6,
+                              "features":  [
+                                               "air_conditioning",
+                                               "luggage_space",
+                                               "cultural_triangle"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV011",
+                              "type":  "van",
+                              "location":  "Matara",
+                              "capacity":  8,
+                              "features":  [
+                                               "air_conditioning",
+                                               "large_luggage_space",
+                                               "south_coast"
+                                           ],
+                              "status":  "available"
+                          },
+                          {
+                              "id":  "SLV012",
+                              "type":  "standard",
+                              "location":  "Mirissa",
+                              "capacity":  4,
+                              "features":  [
+                                               "air_conditioning",
+                                               "luggage_space",
+                                               "south_coast"
+                                           ],
+                              "status":  "available"
+                          }
+                      ]
+}

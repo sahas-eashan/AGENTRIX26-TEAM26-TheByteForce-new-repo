@@ -1,0 +1,14 @@
+{
+  "user_id": "replace-after-login",
+  "nationality": "British",
+  "traveller_type": "foreign",
+  "budget": "180000.00",
+  "currency": "LKR",
+  "trip_days": 6,
+  "interests": ["wildlife", "beaches", "scenic trains", "local food"],
+  "travel_style": "comfortable",
+  "disliked_activities": ["nightlife"],
+  "food_preferences": ["local cuisine"],
+  "mobility_constraints": [],
+  "previous_feedback": []
+}

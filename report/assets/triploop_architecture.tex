@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+
+\usepackage[paperwidth=16in,paperheight=5.9in,margin=0.12in]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\pagestyle{empty}
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{bg}{HTML}{F5F8FC}
+\definecolor{navy}{HTML}{0B1F3A}
+\definecolor{blue}{HTML}{1769E0}
+\definecolor{cyan}{HTML}{10B7C9}
+\definecolor{green}{HTML}{22A06B}
+\definecolor{orange}{HTML}{F59E0B}
+\definecolor{purple}{HTML}{7C3AED}
+\definecolor{card}{HTML}{FFFFFF}
+\definecolor{line}{HTML}{6B7A90}
+
+\begin{document}
+\begin{center}
+\resizebox{0.98\paperwidth}{!}{%
+\begin{tikzpicture}[
+    arrow/.style={-{Stealth[length=3mm]}, line, thick},
+    feedback/.style={-{Stealth[length=3mm]}, purple, thick, dashed},
+    user/.style={draw=orange, very thick, fill=orange!14, rounded corners=8pt, align=center, minimum height=0.95cm, text width=2.0cm, font=\bfseries\small},
+    core/.style={draw=blue, very thick, fill=blue!8, rounded corners=8pt, align=center, minimum height=0.95cm, text width=2.75cm, font=\small},
+    agent/.style={draw=cyan, very thick, fill=cyan!8, rounded corners=8pt, align=center, minimum height=0.95cm, text width=2.75cm, font=\small},
+    tool/.style={draw=green, very thick, fill=green!9, rounded corners=8pt, align=center, minimum height=0.95cm, text width=2.75cm, font=\small},
+    guard/.style={draw=purple, very thick, fill=purple!8, rounded corners=8pt, align=center, minimum height=0.95cm, text width=2.85cm, font=\small},
+    title/.style={font=\Large\bfseries, text=navy},
+    lane/.style={rounded corners=12pt, fill=white, draw=blue!10, line width=0.9pt}
+]
+    \fill[bg] (-1.1,-5.25) rectangle (32.2,5.0);
+    \node[title, anchor=west] at (-0.6,4.7) {TripLoop SL Agentic Architecture};
+    \node[anchor=west, text=line, font=\small] at (-0.6,4.25) {Planning, booking, validation, daily feedback, and proactive replanning for Sri Lanka travel};
+
+    \node[lane, minimum width=15.1cm, minimum height=2.25cm, anchor=west] at (-0.75,-0.85) {};
+    \node[lane, minimum width=13.2cm, minimum height=5.2cm, anchor=west] at (15.9,-2.95) {};
+    \node[lane, minimum width=12.2cm, minimum height=1.95cm, anchor=west] at (-0.75,-5.0) {};
+
+    \node[text=blue, font=\bfseries\small, anchor=west] at (-0.45,1.0) {Core planning pipeline};
+    \node[text=cyan, font=\bfseries\small, anchor=west] at (16.2,2.95) {Execution and validation};
+    \node[text=purple, font=\bfseries\small, anchor=west] at (-0.45,-3.25) {Learning loop};
+
+    \node[user] (USER) at (0,0) {User};
+    \node[core] (MAIN) at (3.0,0) {Main Travel Agent\\Supervisor};
+    \node[core] (PROFILE) at (6.1,0) {Profile Extraction\\Agent};
+    \node[core] (PLANNER) at (9.2,0) {Trip Planning\\Agent};
+
+    \node[tool] (RESEARCH) at (12.6,1.15) {Web Research\\Scraping Tool};
+    \node[tool] (RAG) at (12.6,-1.15) {Travel RAG\\Tool};
+    \node[agent] (PERSONALIZER) at (15.9,0) {Personalization\\Agent};
+    \node[agent] (ITINERARY) at (19.2,0) {Itinerary Builder\\Agent};
+
+    \node[agent] (HOTELSEARCH) at (22.9,2.15) {Hotel Search\\Agent};
+    \node[tool] (HOTELBOOK) at (26.2,2.15) {Hotel Booking\\Tool};
+
+    \node[agent] (TRANSPORT) at (22.9,0.65) {Transport Planning\\Agent};
+    \node[tool] (ROUTE) at (26.2,0.95) {Route + Cost-Time\\Tool};
+    \node[tool] (TRANSPORTBOOK) at (26.2,-0.25) {Transport Booking\\Tool};
+
+    \node[agent] (CULTURE) at (22.9,-1.15) {Cultural Context\\Agent};
+    \node[tool] (WEATHER) at (22.9,-2.65) {Weather / Risk\\Tool};
+    \node[guard] (BUDGET) at (26.2,-1.65) {Budget \& Time\\Validation Agent};
+    \node[guard] (VALIDATOR) at (29.8,0) {Final Validation\\Agent};
+
+    \node[guard] (FEEDBACK) at (3.0,-4.05) {Daily Feedback\\Agent};
+    \node[guard] (MEMORY) at (6.3,-4.05) {Preference Memory\\Agent};
+    \node[guard] (REPLAN) at (9.6,-4.05) {Proactive Replanning\\Agent};
+
+    \draw[arrow] (USER) -- (MAIN);
+    \draw[arrow] (MAIN) -- (PROFILE);
+    \draw[arrow] (PROFILE) -- (PLANNER);
+
+    \draw[arrow] (PLANNER) -- (RESEARCH);
+    \draw[arrow] (PLANNER) -- (RAG);
+    \draw[arrow] (RESEARCH) -- (PERSONALIZER);
+    \draw[arrow] (RAG) -- (PERSONALIZER);
+    \draw[arrow] (PERSONALIZER) -- (ITINERARY);
+
+    \draw[arrow] (ITINERARY) -- (HOTELSEARCH);
+    \draw[arrow] (HOTELSEARCH) -- (HOTELBOOK);
+    \draw[arrow] (ITINERARY) -- (TRANSPORT);
+    \draw[arrow] (TRANSPORT) -- (ROUTE);
+    \draw[arrow] (TRANSPORT) -- (TRANSPORTBOOK);
+    \draw[arrow] (ITINERARY) -- (CULTURE);
+    \draw[arrow] (ITINERARY) -- (WEATHER);
+    \draw[arrow] (ITINERARY) -- (BUDGET);
+
+    \draw[arrow] (HOTELBOOK) -- (BUDGET);
+    \draw[arrow] (TRANSPORTBOOK) -- (BUDGET);
+    \draw[arrow] (CULTURE) -- (VALIDATOR);
+    \draw[arrow] (WEATHER) -- (VALIDATOR);
+    \draw[arrow] (BUDGET) -- (VALIDATOR);
+    \draw[arrow] (VALIDATOR.north) -- ++(0,3.0) -| (MAIN.north);
+    \draw[arrow] (MAIN.north) -- ++(0,0.95) -| (USER.north);
+
+    \draw[feedback] (USER) |- (FEEDBACK);
+    \draw[feedback] (FEEDBACK) -- (MEMORY);
+    \draw[feedback] (MEMORY) -- (REPLAN);
+    \draw[feedback] (REPLAN.north) -- ++(0,1.0) -| (PLANNER.south);
+    \draw[feedback] (REPLAN.east) -- ++(1.0,0) -- ++(0,-0.55) -| (HOTELSEARCH.south);
+    \draw[feedback] (REPLAN.east) -- ++(1.0,0) -- ++(0,-0.9) -| (TRANSPORT.south);
+    \draw[feedback] (REPLAN.east) -- ++(1.0,0) -- ++(0,-1.25) -| (BUDGET.south);
+    \draw[feedback] (REPLAN.east) -- ++(1.0,0) -- ++(0,-1.6) -| (VALIDATOR.south);
+
+    \node[anchor=west, font=\small, text=line] at (19.0,-4.45) {\textcolor{blue}{\rule{0.55cm}{2pt}} request flow \quad \textcolor{purple}{\rule{0.55cm}{2pt}} feedback and replanning};
+\end{tikzpicture}
+}
+\end{center}
+\end{document}

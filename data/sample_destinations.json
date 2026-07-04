@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Ella",
+    "province": "Uva",
+    "interests": ["hiking", "scenic trains", "tea estates"],
+    "typical_daily_cost_lkr": 12000,
+    "recommended_nights": 2
+  },
+  {
+    "name": "Galle",
+    "province": "Southern",
+    "interests": ["culture", "beaches", "local food"],
+    "typical_daily_cost_lkr": 15000,
+    "recommended_nights": 1
+  }
+]
+

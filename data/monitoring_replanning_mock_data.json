@@ -1,0 +1,128 @@
+{
+  "trip_progress": [
+    {
+      "trip_id": "demo-trip-001",
+      "current_day": 2,
+      "location": "Ella",
+      "completed_activities": ["Nine Arches Bridge viewpoint"],
+      "upcoming_activities": ["Little Adam's Peak", "Tea estate viewpoint", "Train to Nuwara Eliya"],
+      "remaining_days": 3
+    },
+    {
+      "trip_id": "demo-trip-sigiriya",
+      "current_day": 3,
+      "location": "Sigiriya",
+      "completed_activities": ["Sigiriya museum", "Sigiriya viewpoint"],
+      "upcoming_activities": ["Dambulla cave temple", "Kandy cultural walk"],
+      "remaining_days": 2
+    },
+    {
+      "trip_id": "demo-trip-budget",
+      "current_day": 4,
+      "location": "Mirissa",
+      "completed_activities": ["Galle Fort walk", "Mirissa beach"],
+      "upcoming_activities": ["Whale watching", "Tissamaharama transfer", "Yala shared safari"],
+      "remaining_days": 2
+    }
+  ],
+  "budget_statuses": [
+    {
+      "trip_id": "demo-trip-001",
+      "total_budget": "150000.00",
+      "spent_to_date": "62000.00",
+      "planned_remaining_cost": "52000.00",
+      "currency": "LKR",
+      "emergency_reserve": "15000.00"
+    },
+    {
+      "trip_id": "demo-trip-sigiriya",
+      "total_budget": "160000.00",
+      "spent_to_date": "85000.00",
+      "planned_remaining_cost": "42000.00",
+      "currency": "LKR",
+      "emergency_reserve": "15000.00"
+    },
+    {
+      "trip_id": "demo-trip-budget",
+      "total_budget": "150000.00",
+      "spent_to_date": "112000.00",
+      "planned_remaining_cost": "43000.00",
+      "currency": "LKR",
+      "emergency_reserve": "10000.00"
+    }
+  ],
+  "replan_templates": [
+    {
+      "trigger": "weather",
+      "location": "Ella",
+      "problem_match": "Little Adam's Peak",
+      "affected_days": [3],
+      "updated_city": "Ella",
+      "options": [
+        {
+          "description": "Replace Little Adam's Peak with a tea factory visit, cafe rest block, and short town walk.",
+          "cost_difference": "2500.00",
+          "activities": ["Tea factory visit", "Cafe rest block", "Short Ella town walk"],
+          "estimated_cost": "9500.00",
+          "risk_notes": ["Avoid hill trails during heavy rain."]
+        },
+        {
+          "description": "Move the hike to the next clear morning and use tomorrow for indoor food/culture stops.",
+          "cost_difference": "1000.00",
+          "activities": ["Local food stop", "Indoor tea tasting", "Move hike to next clear morning"],
+          "estimated_cost": "8000.00",
+          "risk_notes": ["Only hike if live weather improves."]
+        }
+      ],
+      "recommended_option": 0
+    },
+    {
+      "trigger": "feedback",
+      "location": "Sigiriya",
+      "problem_match": "crowded",
+      "affected_days": [4, 5],
+      "updated_city": "Kandy",
+      "options": [
+        {
+          "description": "Avoid peak cultural sites and switch to Dambulla early morning plus a quieter Kandy lake walk.",
+          "cost_difference": "-1500.00",
+          "activities": ["Early Dambulla cave temple", "Quiet Kandy lake walk", "Local rice and curry stop"],
+          "estimated_cost": "11000.00",
+          "risk_notes": ["Start early to avoid crowds."]
+        },
+        {
+          "description": "Replace crowded heritage stops with village food experiences and botanical garden time.",
+          "cost_difference": "2000.00",
+          "activities": ["Village food experience", "Peradeniya Botanical Garden", "Quiet cafe block"],
+          "estimated_cost": "14500.00",
+          "risk_notes": ["Lower crowd density than main heritage sites."]
+        }
+      ],
+      "recommended_option": 0
+    },
+    {
+      "trigger": "budget",
+      "location": "Mirissa",
+      "problem_match": "overspent",
+      "affected_days": [5, 6],
+      "updated_city": "Mirissa",
+      "options": [
+        {
+          "description": "Cancel paid whale watching and use beach, local bus transfers, and low-cost food stops.",
+          "cost_difference": "-18000.00",
+          "activities": ["Beach sunrise", "Local bus transfer", "Budget rice and curry dinner"],
+          "estimated_cost": "7000.00",
+          "risk_notes": ["Keeps spending low for remaining days."]
+        },
+        {
+          "description": "Keep Yala as a shared safari only and downgrade remaining transport to public buses.",
+          "cost_difference": "-12000.00",
+          "activities": ["Public bus to Tissamaharama", "Shared Yala safari", "Guesthouse dinner"],
+          "estimated_cost": "15500.00",
+          "risk_notes": ["Longer travel time, lower cost."]
+        }
+      ],
+      "recommended_option": 0
+    }
+  ]
+}

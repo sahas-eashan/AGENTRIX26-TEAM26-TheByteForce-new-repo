@@ -1,0 +1,23 @@
+{
+  "total_budget": "150000.00",
+  "already_spent": "0.00",
+  "proposed_costs": {
+    "hotel": "60000.00",
+    "transport": "40000.00",
+    "food": "25000.00",
+    "activities": "20000.00"
+  },
+  "emergency_reserve": "10000.00",
+  "currency": "LKR",
+  "days_left": 5,
+  "trade_off_options": [
+    {
+      "name": "Use public transport",
+      "adjustments": {"transport": "-8000.00"}
+    },
+    {
+      "name": "Choose a guesthouse",
+      "adjustments": {"hotel": "-5000.00"}
+    }
+  ]
+}

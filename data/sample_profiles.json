@@ -1,0 +1,31 @@
+[
+  {
+    "user_id": "demo-foreign-001",
+    "nationality": "British",
+    "traveller_type": "foreign",
+    "budget": "180000.00",
+    "currency": "LKR",
+    "trip_days": 6,
+    "interests": ["wildlife", "beaches", "scenic trains", "local food"],
+    "travel_style": "comfortable",
+    "disliked_activities": ["nightlife"],
+    "food_preferences": ["local cuisine"],
+    "mobility_constraints": [],
+    "previous_feedback": []
+  },
+  {
+    "user_id": "demo-local-001",
+    "nationality": "Sri Lankan",
+    "traveller_type": "local",
+    "budget": "75000.00",
+    "currency": "LKR",
+    "trip_days": 3,
+    "interests": ["culture", "hiking"],
+    "travel_style": "budget",
+    "disliked_activities": [],
+    "food_preferences": ["vegetarian"],
+    "mobility_constraints": [],
+    "previous_feedback": ["Prefers quieter attractions"]
+  }
+]
+
